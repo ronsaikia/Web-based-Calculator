@@ -1,0 +1,147 @@
+@font-face {
+font-family: 'HACK'; /* Choose a name for your font */
+src: url('Hackdaddy.otf') format('truetype');
+ /* Add other formats if available for broader browser support */
+font-weight: normal;
+font-style: normal;
+}
+
+@font-face {
+font-family: 'uni'; /* Choose a name for your font */
+src: url('Uni Sans Heavy.otf') format('truetype');
+ /* Add other formats if available for broader browser support */
+font-weight: normal;
+font-style: normal;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #D7CEB2;
+}
+
+
+
+
+#calculator {
+    font-family: "uni";
+    background-color: #7D7E75;
+    border-radius: 15px;
+    max-width: 500px;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+
+#calculator:hover{
+    box-shadow: 0px 0px 40px  #FFFFFF;
+    transform: scale(1.01);
+}
+
+
+
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 25px;
+}
+
+
+#display {
+    width: 100%;
+    height: 90px;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: #2A2C24;
+    color: #FFFDFD;
+
+}
+
+
+
+button {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: none;
+    background-color: #66635B;
+    color: #FFFDFD;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+button:hover{
+    box-shadow: 1px 1px 15px #FFFDFD;
+    transform: scale(1.1);
+    background-color: #FFFDFD;
+    color: #66635B;
+}
+
+button:active{
+    box-shadow: none;
+    opacity: 0.7;
+
+}
+
+.operator-btn {
+    background-color: #00BD9D;
+    transition: all 0.2s;
+
+}
+.operator-btn:hover{
+    box-shadow: 1px 1px 15px #FFFDFD;
+    transform: scale(1.1);
+    background-color: #FFFDFD;
+    color: #00BD9D;
+}
+
+.equal-btn{
+    background-color: #49C6E5;
+    transition: all 0.2s;
+}
+
+.equal-btn:hover {
+    color: #49C6E5;
+    background-color: #FFFDFD;
+}
+
+.chiron {
+    font-family: "HACK";
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-radius: 4px;
+    border: 1px solid #2A2C24;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 1px 1px 15px #2A2C24;
+
+}
+
+.chiron:hover{
+    box-shadow: 1px 1px 15px #FFFDFD;
+    transform: scale(1.2);
+    background-color: #FFFDFD;
+    color: #00BD9D;
+    border: none;
+}
+
+
+.credit-text{
+    padding-left: 18rem;
+    font-size: 1.2rem;
+    
+    
+}
+
+
+
+
